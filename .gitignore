@@ -1,0 +1,9 @@
+/build/
+/public/
+/node_modules/
+/.server_logs/
+.DS_Store
+61a-fa26-animator-bundle-*.zip
+/.provenance/
+/.provenance-manifest
+/.vscode/
